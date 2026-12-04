@@ -119,7 +119,9 @@ Amazon Cognito тарифицируется в зависимости от ко�
 ### Практическая инструкция
 [Открыть hands_on.md](hands_on.md)
 
+## Исходный код React-приложения
 
+[Открыть папку ind-cognito-app на GitHub](https://github.com/Andrei-Boico/IndividualCloud/tree/main/ind-cognito-app)
 
 ## 5. Контрольные вопросы
 
